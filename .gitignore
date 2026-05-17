@@ -1,0 +1,5 @@
+.venv/
+*.rar
+*.msi
+__pycache__/
+.env
